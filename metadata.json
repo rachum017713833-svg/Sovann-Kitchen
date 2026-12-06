@@ -1,0 +1,6 @@
+{
+  "name": "Sovann Kitchen — Phnom Penh Online Menu",
+  "description": "Mobile-first Khmer restaurant website with bilingual English/Khmer menu, dual USD/KHR pricing, localStorage cart, Telegram order checkout, and Gemini menu assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
